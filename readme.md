@@ -114,8 +114,6 @@ Your application should now be accessible at:
 * **Frontend:** http://localhost:3000  
 * **Backend:** http://localhost:5001/api
 
-## **📄 License**
 
-This project is licensed under the MIT License.
 
 ## Developer: Zakria Tahir
